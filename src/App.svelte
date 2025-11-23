@@ -90,4 +90,12 @@
     fill: white;
   }
 
+  h2 {
+    color: white;
+  }
+
+  p {
+    color: white;
+  }
+
 </style>
